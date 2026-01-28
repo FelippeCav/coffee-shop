@@ -11,8 +11,6 @@ It was created as a **front-end practice project**, emphasizing **semantic HTML,
 ## 🚀 Live Demo
 👉 https://felippecav.github.io/coffee-shop/
 
-*(If GitHub Pages is not enabled yet, this link can be added later.)*
-
 ---
 
 ## 🚀 Technologies
