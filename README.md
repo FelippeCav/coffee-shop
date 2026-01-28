@@ -50,7 +50,6 @@ coffee-shop/
 
 ## 🖥️ How to Use
 Clone the repository:
-```bash
 git clone https://github.com/FelippeCav/coffee-shop.git
 
 ---
